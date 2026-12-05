@@ -1,0 +1,28 @@
+# Neverforest Light
+# Author: Noam Shemesh
+# A crisp, comfortable light theme with natural green tones
+# https://github.com/n00ki/themes-omakase
+
+background = #f3f5f1
+foreground = #3c474d
+cursor-color = #3c474d
+cursor-text = #f3f5f1
+selection-background = #d5ded7
+selection-foreground = #3c474d
+
+palette = 0=#3c474d
+palette = 1=#ba3636
+palette = 2=#4f6d0d
+palette = 3=#805f06
+palette = 4=#216b7a
+palette = 5=#9b3f79
+palette = 6=#2d6e47
+palette = 7=#525f5c
+palette = 8=#667265
+palette = 9=#a32929
+palette = 10=#3f5908
+palette = 11=#6b4f03
+palette = 12=#185663
+palette = 13=#853166
+palette = 14=#215a38
+palette = 15=#f9faf7

@@ -1,5 +1,11 @@
 # Change Log
 
+## [0.1.0] - 2026-12-02
+
+### Added
+- Neverforest Light on a cool off-white `#f3f5f1` background with darkened accents
+- Green `#4f6d0d` for created and added indicators in the light variant, since gold washes out on light backgrounds
+
 ## [0.0.3] - 2026-02-05
 
 ### Changed

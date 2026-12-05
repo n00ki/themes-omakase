@@ -19,6 +19,8 @@ A grounded, **earthy utilitarian** dark theme, built as a fusion of two inspirat
 - [**Vesper**](https://github.com/raunofreiberg/vesper) by _Rauno Freiberg_
 - [**Kanagawa.nvim**](https://github.com/rebelot/kanagawa.nvim) by _Tommaso Laurenzi (rebelot)_
 
+Also available as Vika Light, on a warm paper background.
+
 ![Vika](./vika/vika.png)
 
 ➡️ [See the theme folder](./vika)
@@ -40,6 +42,7 @@ Based on *In Bed by 7pm* by [Sarah Drasner](https://github.com/sdras), extended 
 
 A warm, comfortable dark theme with **natural green tones** and a cozy vibe.
 Based on [**Everforest**](https://github.com/sainnhe/everforest) by _Sainnhe Park_, with a darker background and refined palette.
+Also available as Neverforest Light, on a cool off-white background.
 
 ![Neverforest](./neverforest/neverforest.png)
 
@@ -58,12 +61,12 @@ Then restart Zed and select the theme
 ### VSCode / Cursor
 Download the `.vsix` file from the theme's folder and install it using `Extensions: Install from VSIX` or directly via:
 ```
-code --install-extension vika-*.vsix
+code --install-extension vika-0.1.0.vsix
 ```
 
 ### Warp
 Download the desired theme's `.yaml` file and place it in Warp's themes directory:
-`~/.warp/themes` on macOS and Linux
+`~/.warp/themes` on macOS, or `${XDG_DATA_HOME:-$HOME/.local/share}/warp-terminal/themes` on Linux
 
 Then restart Warp and select the theme from Settings → Appearance → Theme
 
@@ -82,6 +85,27 @@ Then add to your Ghostty config (`~/.config/ghostty/config`):
 theme = Vika
 ```
 
+### Follow the system appearance
+
+Vika and Neverforest include light variants. To switch with the OS appearance:
+
+- **Zed.** Both variants live in one file. In `settings.json`:
+  ```json
+  "theme": { "mode": "system", "light": "Vika Light", "dark": "Vika" }
+  ```
+- **VSCode and Cursor.** Both variants live in one extension. In `settings.json`:
+  ```json
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredLightColorTheme": "Vika Light",
+  "workbench.preferredDarkColorTheme": "Vika"
+  ```
+- **OpenCode.** One theme file holds both variants. Set Theme Mode to System to follow your terminal's appearance.
+- **Ghostty.** Install both theme files, then add this line to your config:
+  ```
+  theme = light:Vika Light,dark:Vika
+  ```
+- **Warp.** Install both `.yaml` files. Open Settings, go to Appearance, turn on Sync with OS, and pick the light and dark themes.
+
 ---
 
 ## 📣 Contributing
@@ -93,4 +117,4 @@ If you tweak, port, or remix any of these themes, let me know — I’d love to 
 
 ## 📜 License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE.md)

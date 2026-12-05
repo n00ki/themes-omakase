@@ -1,7 +1,7 @@
 {
   "name": "neverforest",
   "displayName": "Neverforest",
-  "description": "A warm, comfortable dark theme based on Everforest with natural green tones",
+  "description": "A warm, comfortable theme based on Everforest with natural green tones in dark and light variants",
   "author": "Noam Shemesh",
   "license": "MIT",
   "repository": {
@@ -12,12 +12,13 @@
   "keywords": [
     "theme",
     "dark",
+    "light",
     "everforest",
     "natural",
     "green",
     "neverforest"
   ],
-  "version": "0.0.3",
+  "version": "0.1.0",
   "engines": { "vscode": "^1.43.0" },
   "categories": ["Themes"],
   "contributes": {
@@ -26,6 +27,11 @@
         "label": "Neverforest",
         "uiTheme": "vs-dark",
         "path": "./themes/neverforest-color-theme.json"
+      },
+      {
+        "label": "Neverforest Light",
+        "uiTheme": "vs",
+        "path": "./themes/neverforest-light-color-theme.json"
       }
     ]
   }

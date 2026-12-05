@@ -1,7 +1,7 @@
 {
   "name": "vika",
   "displayName": "vika",
-  "description": "A grounded, earthy utilitarian dark theme",
+  "description": "A grounded, earthy utilitarian theme in dark and light variants",
   "author": "Noam Shemesh",
   "license": "MIT",
   "repository": {
@@ -12,11 +12,12 @@
   "keywords": [
     "theme",
     "dark",
+    "light",
     "utilitarian",
     "earthy",
     "vika"
   ],
-  "version": "0.0.1",
+  "version": "0.1.0",
   "engines": {
     "vscode": "^1.43.0"
   },
@@ -27,8 +28,13 @@
     "themes": [
       {
         "label": "Vika",
-        "uiTheme": "vs-dark"  ,
-        "path": "./themes/vika-color-theme.json"
+        "uiTheme": "vs-dark",
+        "path": "./themes/Vika-color-theme.json"
+      },
+      {
+        "label": "Vika Light",
+        "uiTheme": "vs",
+        "path": "./themes/Vika-light-color-theme.json"
       }
     ]
   }
